@@ -1,0 +1,6 @@
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; min-height: 100vh; font-size: 14px; line-height: 1.5; }
+button, input, select, textarea { font: inherit; }
+button { cursor: pointer; }
+button:focus-visible, a:focus-visible { outline: 3px solid #77a9dc; outline-offset: 3px; }
+::selection { color: #102440; background: #dff5ea; }
